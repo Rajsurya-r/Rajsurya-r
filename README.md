@@ -58,7 +58,7 @@ Core tools actively used in recent public projects:
 | **AgentForge** | Trust-aware 6-agent prototype · *OpenVerse ’26 Finalist (R2 submitted)* | **35/35 automated tests**, **12/12 eval prompts**, seeded repair `62 → 100` | [Repo](https://github.com/Rajsurya-r/AgentForge-OpenVerse-Round2) · [Live Demo](https://rajsurya-r.github.io/AgentForge-OpenVerse-Round2/) |
 | **SWYNEX Tasks 1–4** | Agent governance & eval series · *Simulated internship (completed)* | T1 `24/24` · T2 `24/24` · T3 `56/56` matrix · T4 `0/50` over-permissions | [T4](https://github.com/Rajsurya-r/SWYNEX-Deliver-evaluation-report) · [T3](https://github.com/Rajsurya-r/SWYNEX-Test-permissions-and-failures) · [T2](https://github.com/Rajsurya-r/SWYNEX-Build-agent-workflow) · [T1](https://github.com/Rajsurya-r/SWYNEX-Define-bounded-tools) |
 | **FileSure Company Search** | Zero-dependency fuzzy search UI · *Take-home submitted (under review)* | **34/34 browser tests** + 360px mobile check + `AI-MISTAKES.md` | [Repo](https://github.com/Rajsurya-r/filesure-company-search) · [Live Demo](https://rajsurya-r.github.io/filesure-company-search/) |
-| **AetherKernel** | Experimental code-synthesis prototype · *Research prototype, not production* | Passing GitHub Actions CI (`src`, `tests`, `train` scripts) | [Repo](https://github.com/Rajsurya-r/Atherkernel) |
+| **AetherKernel** | Production-grade prototype with public live demo, CI, Docker, evaluation harness · *Release `v1.0.0`* | **43/43 tests (90.4% cov)**, 4-axis eval, **100% F1** AST gate (44 snippets), Docker smoke CI | [Repo](https://github.com/Rajsurya-r/Atherkernel) · [Live Demo](https://rajsurya-r.github.io/Atherkernel/) |
 
 ### 1. Reducate.ai — On-Device Campus RAG Assistant
 `Python` · `Ollama (Qwen2.5 1.5B)` · `FastAPI` · `PyMuPDF` · `BM25 + Dense RRF` · `Cross-Encoder` · `Docker`
@@ -117,12 +117,19 @@ Static zero-dependency search interface over 600 fictional Indian company record
 - **Verification:** `34/34` browser tests (`tests/search-tests.html`) + 360px mobile overflow verification + transparent debugging log of AI-introduced bugs fixed during iteration ([`AI-MISTAKES.md`](https://github.com/Rajsurya-r/filesure-company-search/blob/main/AI-MISTAKES.md)).
 </details>
 
-### 5. AetherKernel *(Experimental Prototype)*
-`Python` · `KùzuDB` · `Tree-sitter` · `PyTorch / PEFT` · `FastAPI` · `Docker Compose` · `GitHub Actions`
+### 5. AetherKernel
+`Python` · `KùzuDB` · `Tree-sitter` · `PyTorch / PEFT` · `FastAPI` · `Prometheus / Grafana` · `Docker Compose` · `GitHub Actions`
 
-Experimental research prototype exploring in-process Code Property Graphs (`KùzuDB`), deterministic Cache-Augmented Generation (CAG) prefix serialization, AST syntax sandboxing, DoRA fine-tuning scripts, and a FastAPI serving wrapper. *(Presented strictly as an experimental prototype exploring ideas — not production-ready claims.)*
+Production-grade prototype with public live demo, CI, Docker, evaluation harness — combining an in-process **KùzuDB + Tree-sitter Code Property Graph**, deterministic **CAG** prefix serialization, a **12-rule Tree-sitter AST security gate** (`AK-SEC-001`–`AK-SEC-012`), a hardened **FastAPI** runtime with auth/rate-limiting/HITL queue, reproducible **DoRA/LoRA FIM** training, and **Prometheus/Grafana** telemetry.
 
-- **Links:** [Repository](https://github.com/Rajsurya-r/Atherkernel)
+- **Links:** [Live Demo](https://rajsurya-r.github.io/Atherkernel/) · [Repository](https://github.com/Rajsurya-r/Atherkernel) · [Release v1.0.0](https://github.com/Rajsurya-r/Atherkernel/releases/tag/v1.0.0)
+<details>
+<summary><b>Architecture, evaluation & honest scope</b></summary>
+
+- **Verification:** `43/43` pytest tests (`90.41%` coverage, `85%` gate), `ruff`/`mypy`/`bandit`/`pip-audit` clean, and Docker smoke tests covering `/health`, `/docs`, `/metrics`, auth `401`/`200`, and `/api/demo/analyze`.
+- **4-axis eval (CPU-only, `eval/run_eval.py`):** `0.5020 ms` cached 2-hop CPG mean (`85.5%` simulated 16-token Radix block reuse vs `10.8%` shuffled), `100.0%` F1 on the 44-snippet security gate (vs `45.2%` legacy stdlib AST), `164` MIT HumanEval-FIM unit-test harness (`100.0%` oracle, `0.6%` stub/heuristic), and tiny `Qwen2Config` DoRA vs LoRA smoke ablation.
+- **Limitations:** No NVIDIA GPU/live vLLM benchmark on this host; public Pages demo serves real exported snapshots with an optional live API connector; static AST checks cover Python only.
+</details>
 
 ---
 
@@ -156,6 +163,7 @@ Every flagship project ships with runnable checks and documented failures instea
 | **AgentForge** | Unit/integration + 12-prompt suite + defect injection | `35/35` tests · `12/12` prompts · `62 → 100` auto-repair | Deterministic in-process JS prototype (no live LLM API calls) |
 | **SWYNEX T3 & T4** | 56-case fault matrix + `n=50` baseline vs hardened eval | `56/56` T3 matrix · `0/50` over-permissions | `4/6` fail-closed OOD paraphrase false denials |
 | **FileSure Search** | Browser test suite + 360px Chrome visual check | `34/34` tests passing · `600/600` CSV↔JSON parity | Hand-tuned for 600 rows; real AI bugs logged in `AI-MISTAKES.md` |
+| **AetherKernel** | 43 pytest tests + 4-axis eval (CPG, 44-snippet sec, 164 HumanEval, DoRA smoke) | `90.4%` cov · `0.5020 ms` CPG · `100%` F1 AST gate · Docker smoke CI | CPU-only (no live GPU vLLM; simulated KV hit; tiny smoke DoRA) |
 
 ### How I Build (AI-Assisted Engineering)
 
