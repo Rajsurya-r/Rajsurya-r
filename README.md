@@ -1,13 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Rajsurya Rajavijayan — Agentic AI Builder | Offline RAG, Multi-Agent Systems, Guardrails & Evaluation | SASTRA AI & DS '27" src="assets/banner-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
-  <img alt="Offline RAG with hybrid BM25 + dense RRF | Bounded agent workflows with fail-closed guardrails | Evaluation-first AI prototyping with honest metrics" src="assets/typing-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/buddha-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/buddha-light.svg">
+  <img alt="Rajsurya Rajavijayan — Agentic AI Builder, Offline RAG, Guardrails & Evaluation. Peace comes from within. Do not seek it without. — Buddha" src="assets/buddha-light.svg" width="100%">
 </picture>
 
 [![B.Tech AI & DS — SASTRA '27](https://img.shields.io/badge/B.Tech_AI_%26_DS-SASTRA_'27-0284C7?style=flat-square)](https://github.com/Rajsurya-r)
