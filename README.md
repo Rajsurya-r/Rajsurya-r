@@ -58,7 +58,7 @@ Core tools actively used in recent public projects:
 | **AgentForge** | Trust-aware 6-agent prototype · *OpenVerse ’26 Finalist (R2 submitted)* | **35/35 automated tests**, **12/12 eval prompts**, seeded repair `62 → 100` | [Repo](https://github.com/Rajsurya-r/AgentForge-OpenVerse-Round2) · [Live Demo](https://rajsurya-r.github.io/AgentForge-OpenVerse-Round2/) |
 | **SWYNEX Tasks 1–4** | Agent governance & eval series · *Simulated internship (completed)* | T1 `24/24` · T2 `24/24` · T3 `56/56` matrix · T4 `0/50` over-permissions | [T4](https://github.com/Rajsurya-r/SWYNEX-Deliver-evaluation-report) · [T3](https://github.com/Rajsurya-r/SWYNEX-Test-permissions-and-failures) · [T2](https://github.com/Rajsurya-r/SWYNEX-Build-agent-workflow) · [T1](https://github.com/Rajsurya-r/SWYNEX-Define-bounded-tools) |
 | **FileSure Company Search** | Zero-dependency fuzzy search UI · *Take-home submitted (under review)* | **34/34 browser tests** + 360px mobile check + `AI-MISTAKES.md` | [Repo](https://github.com/Rajsurya-r/filesure-company-search) · [Live Demo](https://rajsurya-r.github.io/filesure-company-search/) |
-| **AetherKernel** | Production-grade prototype with public live demo, CI, Docker, evaluation harness · *Release `v1.0.0`* | **43/43 tests (90.4% cov)**, 4-axis eval, **100% F1** AST gate (44 snippets), Docker smoke CI | [Repo](https://github.com/Rajsurya-r/Atherkernel) · [Live Demo](https://rajsurya-r.github.io/Atherkernel/) |
+| **AetherKernel** | Production-grade prototype with public live demo, CI, Docker, evaluation harness · *Release `v1.0.0`* | **43/43 tests (90.4% cov)**, 4-axis eval, **100% F1** AST gate (44 snippets), Docker smoke CI | [Repo](https://github.com/Rajsurya-r/Atherkernel) · [Live Demo](https://rajsurya-r.github.io/Atherkernel/) · [Live API](https://aetherkernel-demo.onrender.com/) |
 
 ### 1. Reducate.ai — On-Device Campus RAG Assistant
 `Python` · `Ollama (Qwen2.5 1.5B)` · `FastAPI` · `PyMuPDF` · `BM25 + Dense RRF` · `Cross-Encoder` · `Docker`
@@ -122,7 +122,7 @@ Static zero-dependency search interface over 600 fictional Indian company record
 
 Production-grade prototype with public live demo, CI, Docker, evaluation harness — combining an in-process **KùzuDB + Tree-sitter Code Property Graph**, deterministic **CAG** prefix serialization, a **12-rule Tree-sitter AST security gate** (`AK-SEC-001`–`AK-SEC-012`), a hardened **FastAPI** runtime with auth/rate-limiting/HITL queue, reproducible **DoRA/LoRA FIM** training, and **Prometheus/Grafana** telemetry.
 
-- **Links:** [Live Demo](https://rajsurya-r.github.io/Atherkernel/) · [Repository](https://github.com/Rajsurya-r/Atherkernel) · [Release v1.0.0](https://github.com/Rajsurya-r/Atherkernel/releases/tag/v1.0.0)
+- **Links:** [Live Demo](https://rajsurya-r.github.io/Atherkernel/) · [Live API](https://aetherkernel-demo.onrender.com/) ([`/docs`](https://aetherkernel-demo.onrender.com/docs) · [`/health`](https://aetherkernel-demo.onrender.com/health)) · [Repository](https://github.com/Rajsurya-r/Atherkernel) · [Release v1.0.0](https://github.com/Rajsurya-r/Atherkernel/releases/tag/v1.0.0)
 <details>
 <summary><b>Architecture, evaluation & honest scope</b></summary>
 
