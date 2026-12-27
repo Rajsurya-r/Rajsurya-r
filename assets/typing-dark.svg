@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="40" viewBox="0 0 760 40" role="img" aria-labelledby="t">
+  <title id="t">Offline RAG with hybrid BM25 + dense RRF | Bounded agent workflows with fail-closed guardrails | Evaluation-first AI prototyping with honest metrics</title>
+  <defs>
+    <clipPath id="clip1">
+      <rect x="28" y="0" width="0" height="40">
+        <animate attributeName="width"
+          values="0;424;424;0;0"
+          keyTimes="0;0.14;0.29;0.33;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="28" y="0" width="0" height="40">
+        <animate attributeName="width"
+          values="0;0;416;416;0;0"
+          keyTimes="0;0.33;0.47;0.62;0.66;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="28" y="0" width="0" height="40">
+        <animate attributeName="width"
+          values="0;0;476;476;0"
+          keyTimes="0;0.66;0.80;0.96;1"
+          dur="12s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 16.5px; }
+    </style>
+  </defs>
+
+  <text class="mono" x="8" y="26" fill="#2DD4BF" font-weight="700">&gt;</text>
+
+  <g clip-path="url(#clip1)">
+    <text class="mono" x="28" y="26" fill="#E6EDF3">offline RAG  ·  BM25 + dense RRF reranking</text>
+  </g>
+  <g clip-path="url(#clip2)">
+    <text class="mono" x="28" y="26" fill="#E6EDF3">bounded agents  ·  fail-closed guardrails</text>
+  </g>
+  <g clip-path="url(#clip3)">
+    <text class="mono" x="28" y="26" fill="#E6EDF3">eval-first AI  ·  honest metrics &amp; failure logs</text>
+  </g>
+
+  <rect x="28" y="10" width="2.5" height="20" rx="1" fill="#38BDF8">
+    <animate attributeName="x"
+      values="28;452;452;28;444;444;28;502;502;28"
+      keyTimes="0;0.14;0.29;0.33;0.47;0.62;0.66;0.80;0.96;1"
+      dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
