@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/buddha-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/buddha-light.svg">
-  <img alt="Rajsurya Rajavijayan — Agentic AI Builder, Offline RAG, Guardrails & Evaluation. Peace comes from within. Do not seek it without. — Buddha" src="assets/buddha-light.svg" width="100%">
-</picture>
+<img alt="Profile banner" src="assets/banner.svg" width="100%">
 
 [![B.Tech AI & DS — SASTRA '27](https://img.shields.io/badge/B.Tech_AI_%26_DS-SASTRA_'27-0284C7?style=flat-square)](https://github.com/Rajsurya-r)
 [![Open to 2027 Internships](https://img.shields.io/badge/Open_to-2027_Internships-0D9488?style=flat-square)](mailto:rajsurya.r.dev@gmail.com)
